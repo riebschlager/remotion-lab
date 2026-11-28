@@ -8,6 +8,7 @@ import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {PNG} from 'pngjs';
 import {LoopProps} from '../../src/schema';
 import {fixture} from '../fixtures';
+import {serveBundle} from '../../scripts/lib/render';
 import {presetNames, resolvePreset} from '../../src/presets';
 import type {LayerInstanceInput} from '../../src/layers/registry';
 import type {Modulation} from '../../src/beat/modulation';
@@ -15,18 +16,25 @@ import type {Modulation} from '../../src/beat/modulation';
 let serveUrl: string;
 let bundleDir: string;
 let browser: Awaited<ReturnType<typeof openBrowser>> | undefined;
+let server: Awaited<ReturnType<typeof serveBundle>> | undefined;
 const artifacts = path.resolve('out/loop-tests');
 
 before(async () => {
   await mkdir(artifacts, {recursive: true});
   bundleDir = await mkdtemp(path.join(tmpdir(), 'remotion-loop-tests-'));
-  serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), outDir: bundleDir});
+  await bundle({entryPoint: path.resolve('src/index.ts'), outDir: bundleDir});
+  // Our own server on a free port: per-call servers race for port 3000 across test files.
+  server = await serveBundle(bundleDir);
+  serveUrl = server.url;
   browser = await openBrowser('chrome');
 }, {timeout: 120_000});
 
 after(async () => {
   try { await browser?.close({silent: true}); }
-  finally { if (bundleDir) await rm(bundleDir, {recursive: true, force: true}); }
+  finally {
+    await server?.close();
+    if (bundleDir) await rm(bundleDir, {recursive: true, force: true});
+  }
 });
 
 const select = (id: string, inputProps: Record<string, unknown> = {}) =>

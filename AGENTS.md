@@ -19,7 +19,10 @@ the musical clock and periodic behavior are its core contract.
   compositions also need literal snapshots for Studio's nested controls. Keep
   those snapshots aligned with the registry via `tests/studio-defaults.test.ts`.
 - Run `npm run check` after changes. For rendered motion or timing changes,
-  also run `npm run test:visual`; inspect Studio for aesthetic changes.
+  also run `npm run test:visual`, which renders only what the git changes
+  touch (one sketch's folder → that sketch; shared code → everything). Run
+  `npm run test:visual:all` before committing engine or shared-helper work;
+  CI runs it too. Inspect Studio for aesthetic changes.
   `npm run seamcheck` is a manual diagnostic, not an automated pass/fail test.
 - Official skills and `skills-lock.json` are checked in. Use
   `npm run skills:update` deliberately, review the diff, then run

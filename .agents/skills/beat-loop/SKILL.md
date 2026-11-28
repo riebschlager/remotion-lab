@@ -148,8 +148,11 @@ sketch.
    three consecutive frames. Iterate before reporting.
 8. Preview one more canvas (`--props='{"canvas":"landscape"}'`), then run
    `npm run check`. `npm run test:visual` applies determinism and seam checks
-   to every registered sketch automatically; add sketch-specific tests only
-   for behavior those do not cover.
+   to every registered sketch automatically, scoped to the sketches your
+   changes touch (`-- <id>` names them; `test:visual:all` runs everything).
+   Add sketch-specific tests only for behavior those do not cover; a file
+   dedicated to one sketch belongs in `SKETCH_SPECIFIC_TESTS` in
+   `scripts/lib/visual-scope.ts` so it runs with that sketch.
 
 The seam check is a heuristic. A hit that lands exactly on beat 0 is an
 intended jump and is compared with interior hits; anything larger is a
@@ -322,7 +325,8 @@ canvas contact sheets for phone-size legibility and inspect seam neighbors.
 3. For extra musical constraints, return field-prefixed messages from the
    definition's `validate(props, timing)`, e.g. `radius: exceeds the supported
    range`. Disabled layers skip musical checks; schema constraints always run.
-4. Add loop fixtures and run `npm run check` and `npm run test:visual`.
+4. Add loop fixtures and run `npm run check` and `npm run test:visual:all`
+   (a layer is shared code, so the scoped run would choose everything anyway).
 
 ## Layer instances
 

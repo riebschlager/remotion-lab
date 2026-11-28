@@ -29,7 +29,8 @@ npm run dev          # opens Remotion Studio — edit props live in the right pa
 | `npm run assets:scan` | Describe the collections in `public/assets/` → `collections/<name>/manifest.json` and filmstrips |
 | `npm run typecheck` | TypeScript check |
 | `npm test` | Timing, envelope, event identity, and configuration regression tests |
-| `npm run test:visual` | Rendered seam, determinism, clean defaults, and composition integration tests |
+| `npm run test:visual` | Rendered seam, determinism, clean defaults, and composition integration tests, scoped to what changed; `-- <id>…` names sketches, `-- --dry-run` prints the plan |
+| `npm run test:visual:all` | The full rendered suite, for engine changes and CI |
 | `npm run test:export` | Real exports checked with ffprobe and decoded pixels; not part of the suites above |
 | `npm run skills:check` | Check official skill versions, router references, and compatibility links |
 | `npm run check` | Skill setup + type check + unit tests |
@@ -814,6 +815,36 @@ Shared modulation geometry is automatic for registered layers. Consume
 bundles the real project, launches Remotion's bundled browser (downloaded on
 first use if needed), and renders PNGs at 20% scale. Artifacts remain in
 `out/loop-tests/` for inspection; temporary bundles are removed after testing.
+
+Rendering every sketch takes a long time and grows with each new sketch, so
+`npm run test:visual` decides what to run from the git changes since `main`
+(or since HEAD when on `main`), including untracked files. The rules live in
+`scripts/lib/visual-scope.ts` and are unit-tested:
+
+- A change inside `src/sketches/<id>/` renders only that sketch, plus any
+  visual test file dedicated to it (`milhouse-portal.test.ts` →
+  `milhouse-slices`).
+- A change to `collections/<name>/` or `public/assets/<name>/` renders the
+  sketches that declare that collection (resolved at their default props).
+- Docs, unit tests, export code and the generated registration lists render
+  nothing.
+- A changed visual test file runs that file, and `sketches.test.ts` runs every sketch.
+- Anything else (engine, shared helpers, `define.tsx`, dependencies, the render
+  harness, unknown paths) runs the whole suite.
+
+`npm run test:visual -- shark-frenzy` names sketches explicitly. `npm run
+test:visual:all` runs everything, and CI uses it. Sketch checks render
+several at once on one shared browser. Each check still renders its own frames
+in order, so the determinism test is unaffected. Set `VISUAL_CONCURRENCY` to
+change how many overlap (the default is half the CPU count, capped at 4).
+Two kinds of sketch render in lanes of their own, one check at a time, next to the
+parallel 2D lane: sketches whose folder imports `@remotion/three`, and sketches
+that declare a video clip. When several WebGL pages share the GPU, their
+output differs by a few levels per pixel. Video decoding under load can
+present a neighbouring frame. Either one would fail the exact determinism or
+seam check. Software WebGL avoids the first problem, but it starves the CPU. Each session serves its bundle from its own port (`serveBundle` in
+`scripts/lib/render.ts`), so concurrent renders and test files never compete
+for Remotion's default port.
 
 Rendered fixtures cover offset hits, tails longer than the loop, odd meter,
 rounded tempo, 60fps, clean exports, malformed CLI props, and SeamCheck's

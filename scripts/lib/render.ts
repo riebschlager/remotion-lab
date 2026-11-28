@@ -1,6 +1,8 @@
 /** Shared still-rendering, loop checks and contact sheets for previews and visual tests. */
-import {existsSync} from 'node:fs';
-import {mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
+import {createReadStream, existsSync} from 'node:fs';
+import {mkdir, mkdtemp, readFile, rm, stat, writeFile} from 'node:fs/promises';
+import {createServer} from 'node:http';
+import type {AddressInfo} from 'node:net';
 import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {bundle} from '@remotion/bundler';
@@ -23,6 +25,52 @@ export const missingSketchAssets = (sketch: Sketch, inputProps: Record<string, u
   sketch.assets(sketch.resolve({...sketch.defaultProps, ...inputProps})),
   (file) => existsSync(path.join(publicDir, file)));
 
+const mimeTypes: Record<string, string> = {
+  '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css',
+  '.json': 'application/json', '.map': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp', '.svg': 'image/svg+xml',
+  '.mp4': 'video/mp4', '.webm': 'video/webm', '.mov': 'video/quicktime', '.woff': 'font/woff',
+  '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.otf': 'font/otf', '.glb': 'model/gltf-binary',
+  '.gltf': 'model/gltf+json', '.fbx': 'application/octet-stream', '.wasm': 'application/wasm',
+};
+
+/**
+ * Serve a bundle directory on its own free port. Passing a URL as serveUrl
+ * stops Remotion from starting a server per render call, which races for
+ * port 3000 when several renders or test files run at once.
+ */
+export const serveBundle = async (dir: string) => {
+  const root = path.resolve(dir);
+  const server = createServer(async (request, response) => {
+    try {
+      const pathname = decodeURIComponent(new URL(request.url ?? '/', 'http://localhost').pathname);
+      let file = path.join(root, pathname);
+      if (!file.startsWith(root)) throw new Error('outside the bundle');
+      if ((await stat(file)).isDirectory()) file = path.join(file, 'index.html');
+      const {size} = await stat(file);
+      const headers = {'Content-Type': mimeTypes[path.extname(file).toLowerCase()] ?? 'application/octet-stream',
+        'Accept-Ranges': 'bytes', 'Access-Control-Allow-Origin': '*'};
+      // Video elements seek with byte ranges.
+      const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.range ?? '');
+      if (range) {
+        const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+        const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+        response.writeHead(206, {...headers, 'Content-Range': `bytes ${start}-${end}/${size}`, 'Content-Length': end - start + 1});
+        createReadStream(file, {start, end}).pipe(response);
+        return;
+      }
+      response.writeHead(200, {...headers, 'Content-Length': size});
+      if (request.method === 'HEAD') response.end();
+      else createReadStream(file).pipe(response);
+    } catch {
+      response.writeHead(404).end();
+    }
+  });
+  await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve));
+  const {port} = server.address() as AddressInfo;
+  return {url: `http://127.0.0.1:${port}`, close: () => new Promise<void>((resolve) => server.close(() => resolve()))};
+};
+
 export const openSession = async ({entryPoint = path.resolve('src/index.ts'), publicDir, alias}: {
   entryPoint?: string;
   /** Folder served as public/. Defaults to the project's. */
@@ -32,10 +80,12 @@ export const openSession = async ({entryPoint = path.resolve('src/index.ts'), pu
 } = {}) => {
   const bundleDir = await mkdtemp(path.join(tmpdir(), 'remotion-lab-'));
   // Link the public folder instead of copying it: collections can be large and this bundle is temporary.
-  const serveUrl = await bundle({entryPoint, outDir: bundleDir, symlinkPublicDir: true,
+  await bundle({entryPoint, outDir: bundleDir, symlinkPublicDir: true,
     ...(publicDir ? {publicDir} : {}),
     ...(alias ? {webpackOverride: (config) => ({...config,
       resolve: {...config.resolve, alias: {...config.resolve?.alias, ...alias}}})} : {})});
+  const server = await serveBundle(bundleDir);
+  const serveUrl = server.url;
   const browser = await openBrowser('chrome');
   return {
     select: (id: string, inputProps: Record<string, unknown> = {}) =>
@@ -52,7 +102,10 @@ export const openSession = async ({entryPoint = path.resolve('src/index.ts'), pu
         puppeteerInstance: browser, overwrite: true, ...options}),
     close: async () => {
       try { await browser.close({silent: true}); }
-      finally { await rm(bundleDir, {recursive: true, force: true}); }
+      finally {
+        await server.close();
+        await rm(bundleDir, {recursive: true, force: true});
+      }
     },
   };
 };
