@@ -14,6 +14,9 @@ import infiniteBloom from './infinite-bloom/sketch';
 import milhouseInfiniteBloom from './milhouse-infinite-bloom/sketch';
 import milhouseBreakingNews from './milhouse-breaking-news/sketch';
 import sharkFrenzy from './shark-frenzy/sketch';
+import laPriest from './la-priest/sketch';
+import laPriestAperture from './la-priest-aperture/sketch';
+import laPriestEverNo from './la-priest-ever-no/sketch';
 
 /**
  * Every sketch folder is listed here once. `npm run sketch:new` adds the two
@@ -35,6 +38,9 @@ export const sketches: Sketch[] = [
   milhouseInfiniteBloom,
   milhouseBreakingNews,
   sharkFrenzy,
+  laPriest,
+  laPriestAperture,
+  laPriestEverNo,
 ];
 
 export const findSketch = (id: string) => sketches.find((sketch) => sketch.id === id);

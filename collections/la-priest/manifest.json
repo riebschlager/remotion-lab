@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "collection": "la-priest",
+  "description": "Source material for the LA Priest kinetic concert poster: a portrait collage and three display fonts.",
+  "tags": [
+    "poster",
+    "collage",
+    "display-type"
+  ],
+  "clips": {
+    "clips/movie-2026-11-29-20-08.1.mp4": {
+      "description": "Dense magenta and lime magazine collage with cutout faces, figures, and shifting blocks of print texture.",
+      "tags": [
+        "collage",
+        "magenta",
+        "lime",
+        "portrait",
+        "cut-paper"
+      ],
+      "format": "mp4",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "frameCount": 901,
+      "fps": 30,
+      "fpsRational": [
+        30,
+        1
+      ],
+      "durationSeconds": 30.033333,
+      "timing": "constant",
+      "hasAlpha": false,
+      "hasAudio": false,
+      "loop": {
+        "seamless": false,
+        "seamDifference": 0.1318,
+        "neighborDifference": 0.0245
+      },
+      "filmstrip": {
+        "file": "filmstrips/clips/movie-2026-11-29-20-08.1.mp4.jpg",
+        "frames": [
+          0,
+          180,
+          360,
+          540,
+          720,
+          900
+        ]
+      },
+      "bytes": 52558236
+    }
+  },
+  "fonts": {
+    "Alien Block": {
+      "description": "Angular display face with wide, block-built letterforms.",
+      "tags": [
+        "angular",
+        "display",
+        "geometric"
+      ],
+      "faces": [
+        {
+          "file": "fonts/Alien_Block/AlienBlock-Regular.ttf",
+          "format": "ttf",
+          "subfamily": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "axes": {},
+          "instances": {},
+          "glyphCount": 322,
+          "missingAscii": "",
+          "bytes": 35128
+        }
+      ]
+    },
+    "Michroma": {
+      "description": "Wide geometric sans with rounded rectangular forms.",
+      "tags": [
+        "wide",
+        "geometric",
+        "sans-serif"
+      ],
+      "faces": [
+        {
+          "file": "fonts/Michroma/Michroma-Regular.ttf",
+          "format": "ttf",
+          "subfamily": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "axes": {},
+          "instances": {},
+          "glyphCount": 498,
+          "missingAscii": "",
+          "bytes": 62968
+        }
+      ]
+    },
+    "Nosifer": {
+      "description": "Heavy display face with irregular dripping outlines.",
+      "tags": [
+        "display",
+        "dripping"
+      ],
+      "faces": [
+        {
+          "file": "fonts/Nosifer/Nosifer-Regular.ttf",
+          "format": "ttf",
+          "subfamily": "Regular",
+          "weight": 400,
+          "style": "normal",
+          "axes": {},
+          "instances": {},
+          "glyphCount": 336,
+          "missingAscii": "",
+          "bytes": 41552
+        }
+      ]
+    }
+  }
+}

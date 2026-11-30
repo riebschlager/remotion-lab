@@ -10,10 +10,11 @@ import c7 from './2026-11-02-8/manifest.json';
 import c8 from './2026-11-02-9/manifest.json';
 import c9 from './gif-dancimal/manifest.json';
 import c10 from './gif-flower/manifest.json';
-import c11 from './milhouse-01/manifest.json';
-import c12 from './milhouse-02/manifest.json';
-import c13 from './shark-01/manifest.json';
-import c14 from './test/manifest.json';
+import c11 from './la-priest/manifest.json';
+import c12 from './milhouse-01/manifest.json';
+import c13 from './milhouse-02/manifest.json';
+import c14 from './shark-01/manifest.json';
+import c15 from './test/manifest.json';
 
 /** Every committed collection manifest, keyed by collection name. */
 export const manifests = {
@@ -28,8 +29,9 @@ export const manifests = {
   '2026-11-02-9': c8,
   'gif-dancimal': c9,
   'gif-flower': c10,
-  'milhouse-01': c11,
-  'milhouse-02': c12,
-  'shark-01': c13,
-  'test': c14,
+  'la-priest': c11,
+  'milhouse-01': c12,
+  'milhouse-02': c13,
+  'shark-01': c14,
+  'test': c15,
 };
