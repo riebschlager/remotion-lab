@@ -17,6 +17,7 @@ import sharkFrenzy from './shark-frenzy/sketch';
 import laPriest from './la-priest/sketch';
 import laPriestAperture from './la-priest-aperture/sketch';
 import laPriestEverNo from './la-priest-ever-no/sketch';
+import cubeFlip from './cube-flip/sketch';
 
 /**
  * Every sketch folder is listed here once. `npm run sketch:new` adds the two
@@ -41,6 +42,7 @@ export const sketches: Sketch[] = [
   laPriest,
   laPriestAperture,
   laPriestEverNo,
+  cubeFlip,
 ];
 
 export const findSketch = (id: string) => sketches.find((sketch) => sketch.id === id);
