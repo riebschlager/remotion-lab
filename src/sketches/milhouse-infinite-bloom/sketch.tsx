@@ -6,9 +6,11 @@ import {useBeat} from '../../beat/BeatContext';
 import {stepRandom} from '../../beat/envelopes';
 import {defineSketch, type SketchBaseProps} from '../define';
 import {bloomSettings, InfiniteBloom} from '../infinite-bloom/sketch';
-import {MilhousePortalDive, portalDiveSettings, portalTransition} from '../milhouse-portal-dive/sketch';
+import {BloomScene} from './BloomScene';
+import {portalDiveSettings} from '../milhouse-portal-dive/sketch';
 
 const id = 'milhouse-infinite-bloom';
+const barsPerLoop = 8;
 const flowerRooms = [
   clip('gif-flower', 'Pink Loop GIF by Psyklon.gif'),
   clip('gif-flower', 'Loop Distort GIF by Psyklon.gif'),
@@ -17,6 +19,12 @@ const flowerRooms = [
 ];
 
 const schema = portalDiveSettings.schema.omit({backdrop: true, floorColor: true}).extend({
+  inwardPull: z.number().min(0).max(1.35).step(0.05).default(1)
+    .describe('Stretch the departing flower into the opening'),
+  rollAmount: z.number().min(0).max(1.25).step(0.05).default(1)
+    .describe('Multiply the four camera banks, with zero keeping the horizon level'),
+  splitImpulse: z.number().min(0).max(1.5).step(0.05).default(1)
+    .describe('Compression, spring overshoot and lower-half recoil'),
   bloom: bloomSettings.schema,
   bloomBrightness: z.number().min(0.2).max(1).step(0.05)
     .describe('Brightness of the petals behind Milhouse'),
@@ -25,10 +33,10 @@ const schema = portalDiveSettings.schema.omit({backdrop: true, floorColor: true}
   gifsPerRoom: z.number().int().min(1).max(5).default(3)
     .describe('Distinct GIFs per room, limited by the number in the selected folder'),
 });
-type Props = z.output<typeof schema> & Partial<Pick<SketchBaseProps, 'transparent' | 'bars' | 'variant'>>;
+export type Props = z.output<typeof schema> & Partial<Pick<SketchBaseProps, 'transparent' | 'bars' | 'variant'>>;
 
 const roomTextures = ({bloom, changeRoomTextures, gifsPerRoom, transparent,
-  bars = portalDiveSettings.timing.bars, variant = 0}: Props): ClipRef[][] => {
+  bars = barsPerLoop, variant = 0}: Props): ClipRef[][] => {
   const clips = transparent ? [] : bloomSettings.assets(bloom);
   if (!changeRoomTextures || clips.length < 2) return Array.from({length: bars}, () => clips);
 
@@ -61,25 +69,20 @@ const roomTextures = ({bloom, changeRoomTextures, gifsPerRoom, transparent,
 const backgroundClips = (props: Props) => [...new Set(roomTextures(props).flat())];
 
 const MilhouseInfiniteBloom: React.FC<Props> = props => {
-  const {bloom, bloomBrightness, diveStart, transparent} = props;
-  const {barIndex, barPhase} = useBeat();
+  const {bloom, bloomBrightness, transparent} = props;
+  const {barIndex} = useBeat();
   const rooms = roomTextures(props);
   const filter = `${rooms[barIndex].length ? '' : 'hue-rotate(320deg) '}saturate(1.35) brightness(${bloomBrightness})`;
-  const {plunge} = portalTransition(barPhase, diveStart);
   const next = (barIndex + 1) % rooms.length;
-  const paint = (room: number, bend = 0) => !transparent && <AbsoluteFill style={{filter}}>
-    <InfiniteBloom {...bloom} showFolderPicker={false} innerCurl={bend}
+  const paint = (room: number) => !transparent && <AbsoluteFill style={{filter}}>
+    <InfiniteBloom {...bloom} showFolderPicker={false}
       textureRefs={rooms[room]} />
   </AbsoluteFill>;
 
-  return <AbsoluteFill>
-    {paint(barIndex, 1.35 * Math.sin(Math.PI * plunge))}
-    <MilhousePortalDive {...portalDiveSettings.defaults} {...props} transparent revealBackdropThroughPortal
-      throughCut destinationBackdrop={paint(next)} />
-  </AbsoluteFill>;
+  return <BloomScene {...props} backdrop={paint(barIndex)} destinationBackdrop={paint(next)} />;
 };
 
-const {lift, slide, diveStart, sourceIn, sourceOut, rimColor, echoColor} = portalDiveSettings.defaults;
+const {slide, diveStart, rimColor, echoColor} = portalDiveSettings.defaults;
 
 export default defineSketch({
   id,
@@ -87,7 +90,7 @@ export default defineSketch({
   description: 'Milhouse dives through a series of portals inside an ever-blooming flower.',
   schema,
   defaults: {
-    lift, slide, diveStart, sourceIn, sourceOut, rimColor, echoColor,
+    lift: 1.7, sourceIn: 0, sourceOut: 15.6, slide, diveStart, rimColor, echoColor,
     bloomBrightness: 0.7,
     gifsPerRoom: 3,
     bloom: {
@@ -101,7 +104,7 @@ export default defineSketch({
       center: {...bloomSettings.schema.shape.center.parse(undefined), gifColor: 0},
     },
   },
-  timing: portalDiveSettings.timing,
+  timing: {...portalDiveSettings.timing, bars: barsPerLoop},
   assets: (props) => [...portalDiveSettings.assets, ...backgroundClips(props)],
   clips: (props) => backgroundClips(props).map((texture) => ({
     clip: texture, playback: props.bloom.texturePlayback, field: 'bloom.texturePlayback',

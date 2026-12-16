@@ -138,3 +138,95 @@ Reviewed all four crossings and the return to the opening group in
 [landscape](../../../out/preview/bloom-groups-landscape/sheet.png).
 Both loops passed the strict seam check. The active crossing at frame 52
 repeated pixel for pixel on both canvases at the standard preview scale.
+
+## Breaking gravity
+
+> The central creative idea is that Milhouse splitting apart breaks the physics of the entire universe around him. Milhouse continues dancing, completely unbothered, while the psychedelic environment gets violently sucked into the opening in his body.
+>
+> I love the existing visual aesthetic. Preserve it while making the animation significantly more dynamic, surprising and hypnotic.
+
+Follow [the three passes](plan.md) in order. Try eight bars against four at 120 BPM.
+Preserve the satin palette, group selection, GIF clock, real portal and upright
+destination. Aim for an elastic split first, a collapsing flower second and
+four distinct banks with restrained light effects last. No text or export.
+
+The [48-pose survey](../../../out/poses.png) shows the deep bow around 16 s
+cuts through the head. Trial range 0–15.6 s. The full take's fixed normalization
+keeps feet within 0.01 scene units of the floor and the tallest pose at 5.10.
+Use the same reference even for short excerpts. Stagger the gestures across rooms.
+
+### Pass 1
+
+The [portrait poses](../../../out/preview/gravity-split-portrait/sheet.png)
+show the independent gestures. The original three-pose excerpt repeated one
+opening in every room. Here each room skips three source slots and reserves
+three quarters of a bar of moving pre-roll. Fixed the initial leftward bias
+and increased the upper tilt. Start on the frontal gesture from the second
+row. Keep vertical recoil so the lower surface, cap and projected aperture
+share one height. Raise the reveal camera to read more of the lower face.
+
+### Pass 2
+
+[Portrait](../../../out/preview/gravity-pull-portrait/sheet.png) and
+[landscape](../../../out/preview/gravity-pull-landscape/sheet.png) show
+the opening moving off-axis and swallowing the flower. A ripple crosses
+the petals first. The inverse displacement samples increasingly distant
+parts of the existing animated rings and winds them faster near the cut.
+The angle is measured in short-side coordinates. Reflect the edges for
+coverage. Ease back the upper tilt on impact, then tilt farther as the lens
+climbs. Soften the outgoing image slightly during the fastest stretch.
+The incoming flower and dancer stay outside the displacement filter.
+
+### Pass 3
+
+The [four-bar portrait](../../../out/preview/gravity-four-portrait/sheet.png)
+and [landscape](../../../out/preview/gravity-four-landscape/sheet.png) studies
+work for a short loop. Choose eight bars for distinct performances across
+two trips through the circuit. At 30 fps the 480-frame loop spans 16 seconds.
+The default excerpt is 0–15.6 s. Each bar advances about 1.78 source seconds.
+
+The [bank study in portrait](../../../out/preview/gravity-arc-portrait/sheet.png)
+and [landscape](../../../out/preview/gravity-arc-landscape/sheet.png) convinced
+me to keep the full turn in Singularity. The new dancer stays upright while the
+shirt sweeps around him. Discovery banks gently, Undertow reverses and travels
+farther sideways, Rupture flips and sheds bright flecks. Thin cyan and magenta
+strands stretch briefly between the caps. Contours race out to the rim and die
+before the landing. Limit tilt at the apex of the split to protect the face.
+
+### Verification
+
+The [portrait](../../../out/preview/gravity-final-portrait/sheet.png) and
+[landscape](../../../out/preview/gravity-final-landscape/sheet.png) standard
+sheets pass strict seam and frame-zero determinism. Both include the moving
+last-to-first return. Every fourth beat lands in a different pose. The
+[portrait crossings](../../../out/preview/gravity-crossings-portrait/sheet.png)
+show the last nine frames of each bar and the first two of the next. The shirt
+leaves with the rim. The turn from back to profile continues through frame 360.
+
+The [landscape crossings](../../../out/preview/gravity-crossings-landscape/sheet.png)
+also keep all corners inside the destination before the outgoing geometry drops.
+With all three motion controls at zero the cut still opens. At maximum impulse,
+lift and slide together the upper cap originally left the portrait corner on
+the fourth hit. Move the aim up and across for unusually wide separations and
+increase the field of view with the excess. The default shots remain inside
+the original thresholds.
+
+After reframing, the [portrait](../../../out/preview/gravity-limits-portrait/sheet.png)
+and [landscape](../../../out/preview/gravity-limits-landscape/sheet.png) maximum
+settings keep the full separation visible on the hit. Later cropping during the
+plunge is intentional.
+
+At 20% scale, frame 48 repeated pixel for pixel after seeking to 408 and 37
+in a fresh Remotion browser per format. See [portrait](../../../out/preview/gravity-separate/portrait-48.png)
+and [landscape](../../../out/preview/gravity-separate/landscape-48.png).
+Concurrent WebGL pages produced small color differences. Switching formats in
+one browser also changed a few channel values by one level on the second
+format. Changing which format came first changed which one matched. Keep
+the slight high-speed blur and isolate browsers when comparing pixels.
+Studio launched locally. The browser access host was unavailable for live
+playback review, so visual judgments here come from rendered frame sequences.
+
+The software WebGL control also reproduced frame 48 exactly on both canvases
+within one browser. Project verification passed all 116 unit tests and four
+visual tests. Remotion logged a page-close warning after rejecting invalid
+props in the first visual run. No files were exported or committed.
