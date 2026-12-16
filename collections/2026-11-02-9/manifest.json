@@ -22,10 +22,7 @@
       "height": 381,
       "frameCount": 38,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 1.52,
       "timing": "constant",
       "hasAlpha": true,
@@ -37,14 +34,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/01_gif-dancimal_Relaxed Rainbow Sticker by Neil Sanders.gif.jpg",
-        "frames": [
-          0,
-          7,
-          15,
-          22,
-          30,
-          37
-        ]
+        "frames": [0, 7, 15, 22, 30, 37]
       },
       "bytes": 134822
     },
@@ -65,44 +55,7 @@
       "fpsRational": null,
       "durationSeconds": 1.24,
       "timing": "variable",
-      "frameStarts": [
-        0,
-        0.04,
-        0.08,
-        0.12,
-        0.15,
-        0.18,
-        0.21,
-        0.24,
-        0.27,
-        0.31,
-        0.35,
-        0.39,
-        0.43,
-        0.46,
-        0.49,
-        0.52,
-        0.55,
-        0.58,
-        0.62,
-        0.66,
-        0.7,
-        0.73,
-        0.76,
-        0.79,
-        0.82,
-        0.85,
-        0.89,
-        0.93,
-        0.97,
-        1.01,
-        1.04,
-        1.07,
-        1.1,
-        1.13,
-        1.16,
-        1.2
-      ],
+      "frameStarts": [0, 0.04, 0.08, 0.12, 0.15, 0.18, 0.21, 0.24, 0.27, 0.31, 0.35, 0.39, 0.43, 0.46, 0.49, 0.52, 0.55, 0.58, 0.62, 0.66, 0.7, 0.73, 0.76, 0.79, 0.82, 0.85, 0.89, 0.93, 0.97, 1.01, 1.04, 1.07, 1.1, 1.13, 1.16, 1.2],
       "hasAlpha": true,
       "hasAudio": false,
       "loop": {
@@ -112,14 +65,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/02_gif-dancimal_Happy Dance Sticker by Neil Sanders(2).gif.jpg",
-        "frames": [
-          0,
-          7,
-          14,
-          21,
-          28,
-          35
-        ]
+        "frames": [0, 7, 14, 21, 28, 35]
       },
       "bytes": 410343
     },
@@ -136,10 +82,7 @@
       "height": 399,
       "frameCount": 96,
       "fps": 50,
-      "fpsRational": [
-        50,
-        1
-      ],
+      "fpsRational": [50, 1],
       "durationSeconds": 1.92,
       "timing": "constant",
       "hasAlpha": true,
@@ -151,14 +94,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/03_gif-og-sticker_homer_covering_eyes.gif.jpg",
-        "frames": [
-          0,
-          19,
-          38,
-          57,
-          76,
-          95
-        ]
+        "frames": [0, 19, 38, 57, 76, 95]
       },
       "bytes": 1237208
     },
@@ -175,10 +111,7 @@
       "height": 480,
       "frameCount": 32,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 1.28,
       "timing": "constant",
       "hasAlpha": true,
@@ -190,14 +123,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/04_gif-og-sticker_milhouse_walking.gif.jpg",
-        "frames": [
-          0,
-          6,
-          12,
-          19,
-          25,
-          31
-        ]
+        "frames": [0, 6, 12, 19, 25, 31]
       },
       "bytes": 290822
     },
@@ -214,10 +140,7 @@
       "height": 192,
       "frameCount": 130,
       "fps": 10,
-      "fpsRational": [
-        10,
-        1
-      ],
+      "fpsRational": [10, 1],
       "durationSeconds": 13,
       "timing": "constant",
       "hasAlpha": true,
@@ -229,14 +152,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/05_gif-og-sticker_party_text.gif.jpg",
-        "frames": [
-          0,
-          26,
-          52,
-          77,
-          103,
-          129
-        ]
+        "frames": [0, 26, 52, 77, 103, 129]
       },
       "bytes": 337339
     },
@@ -253,10 +169,7 @@
       "height": 500,
       "frameCount": 70,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 2.1,
       "timing": "constant",
       "hasAlpha": true,
@@ -268,14 +181,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/06_gif-og-sticker_afro_man_dancing.gif.jpg",
-        "frames": [
-          0,
-          14,
-          28,
-          41,
-          55,
-          69
-        ]
+        "frames": [0, 14, 28, 41, 55, 69]
       },
       "bytes": 1430556
     },
@@ -295,37 +201,7 @@
       "fpsRational": null,
       "durationSeconds": 3.92,
       "timing": "variable",
-      "frameStarts": [
-        0,
-        0.08,
-        0.16,
-        0.24,
-        0.32,
-        0.4,
-        0.48,
-        0.56,
-        0.64,
-        0.72,
-        0.8,
-        0.88,
-        0.96,
-        1.04,
-        1.12,
-        1.2,
-        1.28,
-        1.36,
-        1.44,
-        1.52,
-        1.6,
-        1.68,
-        1.76,
-        1.84,
-        1.92,
-        2,
-        2.08,
-        2.16,
-        2.24
-      ],
+      "frameStarts": [0, 0.08, 0.16, 0.24, 0.32, 0.4, 0.48, 0.56, 0.64, 0.72, 0.8, 0.88, 0.96, 1.04, 1.12, 1.2, 1.28, 1.36, 1.44, 1.52, 1.6, 1.68, 1.76, 1.84, 1.92, 2, 2.08, 2.16, 2.24],
       "hasAlpha": true,
       "hasAudio": false,
       "loop": {
@@ -335,14 +211,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/07_gif-lines_Animation Loop Sticker by Keyframe Kit(3).gif.jpg",
-        "frames": [
-          0,
-          6,
-          11,
-          17,
-          22,
-          28
-        ]
+        "frames": [0, 6, 11, 17, 22, 28]
       },
       "bytes": 49760
     },
@@ -359,10 +228,7 @@
       "height": 480,
       "frameCount": 6,
       "fps": 5,
-      "fpsRational": [
-        5,
-        1
-      ],
+      "fpsRational": [5, 1],
       "durationSeconds": 1.2,
       "timing": "constant",
       "hasAlpha": true,
@@ -374,14 +240,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/08_gif-special_Raining Rainy Day Sticker by zandraart.gif.jpg",
-        "frames": [
-          0,
-          1,
-          2,
-          3,
-          4,
-          5
-        ]
+        "frames": [0, 1, 2, 3, 4, 5]
       },
       "bytes": 72265
     },
@@ -398,10 +257,7 @@
       "height": 500,
       "frameCount": 115,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 4.6,
       "timing": "constant",
       "hasAlpha": true,
@@ -413,14 +269,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/09_gif-fun_Check Out Short Film Sticker by Pleins Écrans.gif.jpg",
-        "frames": [
-          0,
-          23,
-          46,
-          68,
-          91,
-          114
-        ]
+        "frames": [0, 23, 46, 68, 91, 114]
       },
       "bytes": 794973
     },
@@ -440,37 +289,7 @@
       "fpsRational": null,
       "durationSeconds": 3.92,
       "timing": "variable",
-      "frameStarts": [
-        0,
-        0.08,
-        0.16,
-        0.24,
-        0.32,
-        0.4,
-        0.48,
-        0.56,
-        0.64,
-        0.72,
-        0.8,
-        0.88,
-        0.96,
-        1.04,
-        1.12,
-        1.2,
-        1.28,
-        1.36,
-        1.44,
-        1.52,
-        1.6,
-        1.68,
-        1.76,
-        1.84,
-        1.92,
-        2,
-        2.08,
-        2.16,
-        2.24
-      ],
+      "frameStarts": [0, 0.08, 0.16, 0.24, 0.32, 0.4, 0.48, 0.56, 0.64, 0.72, 0.8, 0.88, 0.96, 1.04, 1.12, 1.2, 1.28, 1.36, 1.44, 1.52, 1.6, 1.68, 1.76, 1.84, 1.92, 2, 2.08, 2.16, 2.24],
       "hasAlpha": true,
       "hasAudio": false,
       "loop": {
@@ -480,14 +299,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/10_gif-lines_Animation Loop Sticker by Keyframe Kit.gif.jpg",
-        "frames": [
-          0,
-          6,
-          11,
-          17,
-          22,
-          28
-        ]
+        "frames": [0, 6, 11, 17, 22, 28]
       },
       "bytes": 59669
     },
@@ -504,10 +316,7 @@
       "height": 480,
       "frameCount": 18,
       "fps": 10,
-      "fpsRational": [
-        10,
-        1
-      ],
+      "fpsRational": [10, 1],
       "durationSeconds": 1.8,
       "timing": "constant",
       "hasAlpha": true,
@@ -519,14 +328,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/11_gif-mood_Black And White Photography Sticker by Jewish Museum of Australia(1).gif.jpg",
-        "frames": [
-          0,
-          3,
-          7,
-          10,
-          14,
-          17
-        ]
+        "frames": [0, 3, 7, 10, 14, 17]
       },
       "bytes": 339891
     },
@@ -543,10 +345,7 @@
       "height": 480,
       "frameCount": 14,
       "fps": 10,
-      "fpsRational": [
-        10,
-        1
-      ],
+      "fpsRational": [10, 1],
       "durationSeconds": 1.4,
       "timing": "constant",
       "hasAlpha": true,
@@ -558,14 +357,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/12_gif-og-sticker_woman_shrug.gif.jpg",
-        "frames": [
-          0,
-          3,
-          5,
-          8,
-          10,
-          13
-        ]
+        "frames": [0, 3, 5, 8, 10, 13]
       },
       "bytes": 480748
     },
@@ -582,10 +374,7 @@
       "height": 480,
       "frameCount": 14,
       "fps": 5,
-      "fpsRational": [
-        5,
-        1
-      ],
+      "fpsRational": [5, 1],
       "durationSeconds": 2.8,
       "timing": "constant",
       "hasAlpha": true,
@@ -597,14 +386,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/13_gif-mood_Black And White Photography Sticker by Jewish Museum of Australia(2).gif.jpg",
-        "frames": [
-          0,
-          3,
-          5,
-          8,
-          10,
-          13
-        ]
+        "frames": [0, 3, 5, 8, 10, 13]
       },
       "bytes": 851258
     },
@@ -622,10 +404,7 @@
       "height": 480,
       "frameCount": 16,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 0.64,
       "timing": "constant",
       "hasAlpha": true,
@@ -637,14 +416,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/14_gif-dancimal_Dance Dancing Sticker by Neil Sanders.gif.jpg",
-        "frames": [
-          0,
-          3,
-          6,
-          9,
-          12,
-          15
-        ]
+        "frames": [0, 3, 6, 9, 12, 15]
       },
       "bytes": 180315
     },
@@ -661,10 +433,7 @@
       "height": 424,
       "frameCount": 10,
       "fps": 14.285714,
-      "fpsRational": [
-        100,
-        7
-      ],
+      "fpsRational": [100, 7],
       "durationSeconds": 0.7,
       "timing": "constant",
       "hasAlpha": true,
@@ -676,14 +445,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/15_gif-special_See Third Eye Sticker by Tarver.gif.jpg",
-        "frames": [
-          0,
-          2,
-          4,
-          5,
-          7,
-          9
-        ]
+        "frames": [0, 2, 4, 5, 7, 9]
       },
       "bytes": 104444
     },
@@ -700,10 +462,7 @@
       "height": 439,
       "frameCount": 58,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 1.74,
       "timing": "constant",
       "hasAlpha": true,
@@ -715,14 +474,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/16_gif-og-sticker_rick_sanchez_dancing.gif.jpg",
-        "frames": [
-          0,
-          11,
-          23,
-          34,
-          46,
-          57
-        ]
+        "frames": [0, 11, 23, 34, 46, 57]
       },
       "bytes": 591177
     },
@@ -743,32 +495,7 @@
       "fpsRational": null,
       "durationSeconds": 0.8,
       "timing": "variable",
-      "frameStarts": [
-        0,
-        0.05,
-        0.08,
-        0.11,
-        0.14,
-        0.17,
-        0.2,
-        0.25,
-        0.28,
-        0.31,
-        0.34,
-        0.37,
-        0.4,
-        0.45,
-        0.48,
-        0.51,
-        0.54,
-        0.57,
-        0.6,
-        0.65,
-        0.68,
-        0.71,
-        0.74,
-        0.77
-      ],
+      "frameStarts": [0, 0.05, 0.08, 0.11, 0.14, 0.17, 0.2, 0.25, 0.28, 0.31, 0.34, 0.37, 0.4, 0.45, 0.48, 0.51, 0.54, 0.57, 0.6, 0.65, 0.68, 0.71, 0.74, 0.77],
       "hasAlpha": true,
       "hasAudio": false,
       "loop": {
@@ -778,14 +505,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/17_gif-dancimal_Dance Party Sticker by Neil Sanders.gif.jpg",
-        "frames": [
-          0,
-          5,
-          9,
-          14,
-          18,
-          23
-        ]
+        "frames": [0, 5, 9, 14, 18, 23]
       },
       "bytes": 164098
     },
@@ -802,10 +522,7 @@
       "height": 480,
       "frameCount": 7,
       "fps": 7.692308,
-      "fpsRational": [
-        100,
-        13
-      ],
+      "fpsRational": [100, 13],
       "durationSeconds": 0.91,
       "timing": "constant",
       "hasAlpha": true,
@@ -817,14 +534,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/18_gif-special_White Horse Sticker by Anni Bernet.gif.jpg",
-        "frames": [
-          0,
-          1,
-          2,
-          4,
-          5,
-          6
-        ]
+        "frames": [0, 1, 2, 4, 5, 6]
       },
       "bytes": 63073
     },
@@ -844,178 +554,7 @@
       "fpsRational": null,
       "durationSeconds": 6.88,
       "timing": "variable",
-      "frameStarts": [
-        0,
-        0.12,
-        0.16,
-        0.2,
-        0.24,
-        0.28,
-        0.32,
-        0.36,
-        0.4,
-        0.44,
-        0.48,
-        0.52,
-        0.56,
-        0.6,
-        0.64,
-        0.68,
-        0.72,
-        0.76,
-        0.8,
-        0.84,
-        0.88,
-        0.92,
-        0.96,
-        1,
-        1.04,
-        1.08,
-        1.12,
-        1.16,
-        1.2,
-        1.24,
-        1.28,
-        1.32,
-        1.36,
-        1.4,
-        1.44,
-        1.48,
-        1.52,
-        1.56,
-        1.6,
-        1.64,
-        1.68,
-        1.72,
-        1.76,
-        1.8,
-        1.84,
-        1.88,
-        1.92,
-        1.96,
-        2,
-        2.04,
-        2.08,
-        2.12,
-        2.16,
-        2.2,
-        2.24,
-        2.28,
-        2.32,
-        2.36,
-        2.4,
-        2.44,
-        2.48,
-        2.52,
-        2.56,
-        2.6,
-        2.64,
-        2.68,
-        2.72,
-        2.76,
-        2.8,
-        2.84,
-        2.88,
-        2.92,
-        2.96,
-        3,
-        3.04,
-        3.08,
-        3.12,
-        3.16,
-        3.2,
-        3.24,
-        3.28,
-        3.32,
-        3.36,
-        3.4,
-        3.44,
-        3.48,
-        3.52,
-        3.56,
-        3.6,
-        3.64,
-        3.68,
-        3.72,
-        3.76,
-        3.8,
-        3.84,
-        3.88,
-        3.92,
-        3.96,
-        4,
-        4.04,
-        4.08,
-        4.12,
-        4.16,
-        4.2,
-        4.24,
-        4.28,
-        4.32,
-        4.36,
-        4.4,
-        4.44,
-        4.48,
-        4.52,
-        4.56,
-        4.6,
-        4.64,
-        4.68,
-        4.72,
-        4.76,
-        4.8,
-        4.84,
-        4.88,
-        4.92,
-        4.96,
-        5,
-        5.04,
-        5.08,
-        5.12,
-        5.16,
-        5.2,
-        5.24,
-        5.28,
-        5.32,
-        5.36,
-        5.4,
-        5.44,
-        5.48,
-        5.52,
-        5.56,
-        5.6,
-        5.64,
-        5.68,
-        5.72,
-        5.76,
-        5.8,
-        5.84,
-        5.88,
-        5.92,
-        5.96,
-        6,
-        6.04,
-        6.08,
-        6.12,
-        6.16,
-        6.2,
-        6.24,
-        6.28,
-        6.32,
-        6.36,
-        6.4,
-        6.44,
-        6.48,
-        6.52,
-        6.56,
-        6.6,
-        6.64,
-        6.68,
-        6.72,
-        6.76,
-        6.8,
-        6.84
-      ],
+      "frameStarts": [0, 0.12, 0.16, 0.2, 0.24, 0.28, 0.32, 0.36, 0.4, 0.44, 0.48, 0.52, 0.56, 0.6, 0.64, 0.68, 0.72, 0.76, 0.8, 0.84, 0.88, 0.92, 0.96, 1, 1.04, 1.08, 1.12, 1.16, 1.2, 1.24, 1.28, 1.32, 1.36, 1.4, 1.44, 1.48, 1.52, 1.56, 1.6, 1.64, 1.68, 1.72, 1.76, 1.8, 1.84, 1.88, 1.92, 1.96, 2, 2.04, 2.08, 2.12, 2.16, 2.2, 2.24, 2.28, 2.32, 2.36, 2.4, 2.44, 2.48, 2.52, 2.56, 2.6, 2.64, 2.68, 2.72, 2.76, 2.8, 2.84, 2.88, 2.92, 2.96, 3, 3.04, 3.08, 3.12, 3.16, 3.2, 3.24, 3.28, 3.32, 3.36, 3.4, 3.44, 3.48, 3.52, 3.56, 3.6, 3.64, 3.68, 3.72, 3.76, 3.8, 3.84, 3.88, 3.92, 3.96, 4, 4.04, 4.08, 4.12, 4.16, 4.2, 4.24, 4.28, 4.32, 4.36, 4.4, 4.44, 4.48, 4.52, 4.56, 4.6, 4.64, 4.68, 4.72, 4.76, 4.8, 4.84, 4.88, 4.92, 4.96, 5, 5.04, 5.08, 5.12, 5.16, 5.2, 5.24, 5.28, 5.32, 5.36, 5.4, 5.44, 5.48, 5.52, 5.56, 5.6, 5.64, 5.68, 5.72, 5.76, 5.8, 5.84, 5.88, 5.92, 5.96, 6, 6.04, 6.08, 6.12, 6.16, 6.2, 6.24, 6.28, 6.32, 6.36, 6.4, 6.44, 6.48, 6.52, 6.56, 6.6, 6.64, 6.68, 6.72, 6.76, 6.8, 6.84],
       "hasAlpha": true,
       "hasAudio": false,
       "loop": {
@@ -1025,14 +564,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/19_gif-og-sticker_cars_driving_past.gif.jpg",
-        "frames": [
-          0,
-          34,
-          68,
-          101,
-          135,
-          169
-        ]
+        "frames": [0, 34, 68, 101, 135, 169]
       },
       "bytes": 2399651
     },
@@ -1049,10 +581,7 @@
       "height": 550,
       "frameCount": 24,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 0.72,
       "timing": "constant",
       "hasAlpha": true,
@@ -1064,14 +593,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/20_gif-weird_3D Eat Sticker by jellygummies.gif.jpg",
-        "frames": [
-          0,
-          5,
-          9,
-          14,
-          18,
-          23
-        ]
+        "frames": [0, 5, 9, 14, 18, 23]
       },
       "bytes": 1798392
     },
@@ -1089,10 +611,7 @@
       "height": 286,
       "frameCount": 20,
       "fps": 20,
-      "fpsRational": [
-        20,
-        1
-      ],
+      "fpsRational": [20, 1],
       "durationSeconds": 1,
       "timing": "constant",
       "hasAlpha": true,
@@ -1104,14 +623,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/21_gif-dancimal_Dance Love Sticker by Neil Sanders.gif.jpg",
-        "frames": [
-          0,
-          4,
-          8,
-          11,
-          15,
-          19
-        ]
+        "frames": [0, 4, 8, 11, 15, 19]
       },
       "bytes": 239000
     },
@@ -1128,10 +640,7 @@
       "height": 480,
       "frameCount": 240,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 7.2,
       "timing": "constant",
       "hasAlpha": true,
@@ -1143,14 +652,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/22_gif-dunno_Loop 3D Sticker by tkkjee.gif.jpg",
-        "frames": [
-          0,
-          48,
-          96,
-          143,
-          191,
-          239
-        ]
+        "frames": [0, 48, 96, 143, 191, 239]
       },
       "bytes": 3051108
     },
@@ -1167,10 +669,7 @@
       "height": 463,
       "frameCount": 3,
       "fps": 5,
-      "fpsRational": [
-        5,
-        1
-      ],
+      "fpsRational": [5, 1],
       "durationSeconds": 0.6,
       "timing": "constant",
       "hasAlpha": true,
@@ -1182,11 +681,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/23_gif-dunno_Rose Love Sticker.gif.jpg",
-        "frames": [
-          0,
-          1,
-          2
-        ]
+        "frames": [0, 1, 2]
       },
       "bytes": 130710
     },
@@ -1203,10 +698,7 @@
       "height": 480,
       "frameCount": 10,
       "fps": 14.285714,
-      "fpsRational": [
-        100,
-        7
-      ],
+      "fpsRational": [100, 7],
       "durationSeconds": 0.7,
       "timing": "constant",
       "hasAlpha": true,
@@ -1218,14 +710,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/24_gif-paint_Miss You Art Sticker copy.gif.jpg",
-        "frames": [
-          0,
-          2,
-          4,
-          5,
-          7,
-          9
-        ]
+        "frames": [0, 2, 4, 5, 7, 9]
       },
       "bytes": 130455
     },
@@ -1242,10 +727,7 @@
       "height": 480,
       "frameCount": 60,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 1.8,
       "timing": "constant",
       "hasAlpha": true,
@@ -1257,14 +739,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/25_gif-dunno_Glitch 3D Sticker by Zhora Kosyakov.gif.jpg",
-        "frames": [
-          0,
-          12,
-          24,
-          35,
-          47,
-          59
-        ]
+        "frames": [0, 12, 24, 35, 47, 59]
       },
       "bytes": 2136003
     },
@@ -1282,10 +757,7 @@
       "height": 600,
       "frameCount": 32,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 1.28,
       "timing": "constant",
       "hasAlpha": true,
@@ -1297,14 +769,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/26_gif-dancimal_Big Dog Dancing Sticker by Neil Sanders.gif.jpg",
-        "frames": [
-          0,
-          6,
-          12,
-          19,
-          25,
-          31
-        ]
+        "frames": [0, 6, 12, 19, 25, 31]
       },
       "bytes": 497901
     },
@@ -1321,10 +786,7 @@
       "height": 375,
       "frameCount": 50,
       "fps": 33.333333,
-      "fpsRational": [
-        100,
-        3
-      ],
+      "fpsRational": [100, 3],
       "durationSeconds": 1.5,
       "timing": "constant",
       "hasAlpha": true,
@@ -1336,14 +798,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/27_gif-og-sticker_spongebob_running_scared.gif.jpg",
-        "frames": [
-          0,
-          10,
-          20,
-          29,
-          39,
-          49
-        ]
+        "frames": [0, 10, 20, 29, 39, 49]
       },
       "bytes": 995839
     },
@@ -1360,10 +815,7 @@
       "height": 215,
       "frameCount": 60,
       "fps": 12.5,
-      "fpsRational": [
-        25,
-        2
-      ],
+      "fpsRational": [25, 2],
       "durationSeconds": 4.8,
       "timing": "constant",
       "hasAlpha": true,
@@ -1375,14 +827,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/28_gif-og-sticker_opening_pink_rose.gif.jpg",
-        "frames": [
-          0,
-          12,
-          24,
-          35,
-          47,
-          59
-        ]
+        "frames": [0, 12, 24, 35, 47, 59]
       },
       "bytes": 917111
     },
@@ -1399,10 +844,7 @@
       "height": 480,
       "frameCount": 12,
       "fps": 6.666667,
-      "fpsRational": [
-        20,
-        3
-      ],
+      "fpsRational": [20, 3],
       "durationSeconds": 1.8,
       "timing": "constant",
       "hasAlpha": true,
@@ -1414,14 +856,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/29_gif-mood_Black And White Art Sticker by Jewish Museum of Australia.gif.jpg",
-        "frames": [
-          0,
-          2,
-          4,
-          7,
-          9,
-          11
-        ]
+        "frames": [0, 2, 4, 7, 9, 11]
       },
       "bytes": 643110
     },
@@ -1438,10 +873,7 @@
       "height": 480,
       "frameCount": 73,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 2.92,
       "timing": "constant",
       "hasAlpha": true,
@@ -1453,14 +885,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/30_gif-og-sticker_melting_ice_cream_cone.gif.jpg",
-        "frames": [
-          0,
-          14,
-          29,
-          43,
-          58,
-          72
-        ]
+        "frames": [0, 14, 29, 43, 58, 72]
       },
       "bytes": 1628950
     }

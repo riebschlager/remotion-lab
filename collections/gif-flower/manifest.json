@@ -22,10 +22,7 @@
       "height": 493,
       "frameCount": 31,
       "fps": 14.285714,
-      "fpsRational": [
-        100,
-        7
-      ],
+      "fpsRational": [100, 7],
       "durationSeconds": 2.17,
       "timing": "constant",
       "hasAlpha": false,
@@ -37,14 +34,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Art 3D GIF by toomanynadias.gif.jpg",
-        "frames": [
-          0,
-          6,
-          12,
-          18,
-          24,
-          30
-        ]
+        "frames": [0, 6, 12, 18, 24, 30]
       },
       "bytes": 1542234
     },
@@ -61,10 +51,7 @@
       "height": 480,
       "frameCount": 100,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 4,
       "timing": "constant",
       "hasAlpha": false,
@@ -76,14 +63,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Fire Disco GIF by Feliks Tomasz Konczakowski.gif.jpg",
-        "frames": [
-          0,
-          20,
-          40,
-          59,
-          79,
-          99
-        ]
+        "frames": [0, 20, 40, 59, 79, 99]
       },
       "bytes": 11341486
     },
@@ -100,10 +80,7 @@
       "height": 400,
       "frameCount": 9,
       "fps": 5,
-      "fpsRational": [
-        5,
-        1
-      ],
+      "fpsRational": [5, 1],
       "durationSeconds": 1.8,
       "timing": "constant",
       "hasAlpha": false,
@@ -115,14 +92,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Fun Vintage GIF by Daisy Lemon.gif.jpg",
-        "frames": [
-          0,
-          2,
-          3,
-          5,
-          6,
-          8
-        ]
+        "frames": [0, 2, 3, 5, 6, 8]
       },
       "bytes": 724680
     },
@@ -139,10 +109,7 @@
       "height": 480,
       "frameCount": 29,
       "fps": 15,
-      "fpsRational": [
-        15,
-        1
-      ],
+      "fpsRational": [15, 1],
       "durationSeconds": 1.933333,
       "timing": "constant",
       "hasAlpha": false,
@@ -154,14 +121,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Happy Animation GIF by DOMCAKE.gif.jpg",
-        "frames": [
-          0,
-          6,
-          11,
-          17,
-          22,
-          28
-        ]
+        "frames": [0, 6, 11, 17, 22, 28]
       },
       "bytes": 2369657
     },
@@ -178,10 +138,7 @@
       "height": 450,
       "frameCount": 60,
       "fps": 15,
-      "fpsRational": [
-        15,
-        1
-      ],
+      "fpsRational": [15, 1],
       "durationSeconds": 4,
       "timing": "constant",
       "hasAlpha": false,
@@ -193,14 +150,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Hypnotic Animation GIF by SymmetryInChaos.gif.jpg",
-        "frames": [
-          0,
-          12,
-          24,
-          35,
-          47,
-          59
-        ]
+        "frames": [0, 12, 24, 35, 47, 59]
       },
       "bytes": 7413136
     },
@@ -217,10 +167,7 @@
       "height": 460,
       "frameCount": 26,
       "fps": 15,
-      "fpsRational": [
-        15,
-        1
-      ],
+      "fpsRational": [15, 1],
       "durationSeconds": 1.733333,
       "timing": "constant",
       "hasAlpha": false,
@@ -232,14 +179,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Kaleidoscope Visuals GIF by SymmetryInChaos.gif.jpg",
-        "frames": [
-          0,
-          5,
-          10,
-          15,
-          20,
-          25
-        ]
+        "frames": [0, 5, 10, 15, 20, 25]
       },
       "bytes": 2156223
     },
@@ -256,10 +196,7 @@
       "height": 480,
       "frameCount": 32,
       "fps": 14.285714,
-      "fpsRational": [
-        100,
-        7
-      ],
+      "fpsRational": [100, 7],
       "durationSeconds": 2.24,
       "timing": "constant",
       "hasAlpha": false,
@@ -271,14 +208,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Loop Distort GIF by Psyklon.gif.jpg",
-        "frames": [
-          0,
-          6,
-          12,
-          19,
-          25,
-          31
-        ]
+        "frames": [0, 6, 12, 19, 25, 31]
       },
       "bytes": 3627878
     },
@@ -295,10 +225,7 @@
       "height": 512,
       "frameCount": 32,
       "fps": 10,
-      "fpsRational": [
-        10,
-        1
-      ],
+      "fpsRational": [10, 1],
       "durationSeconds": 3.2,
       "timing": "constant",
       "hasAlpha": false,
@@ -310,14 +237,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Pink Loop GIF by Psyklon.gif.jpg",
-        "frames": [
-          0,
-          6,
-          12,
-          19,
-          25,
-          31
-        ]
+        "frames": [0, 6, 12, 19, 25, 31]
       },
       "bytes": 4096395
     },
@@ -334,10 +254,7 @@
       "height": 480,
       "frameCount": 450,
       "fps": 15,
-      "fpsRational": [
-        15,
-        1
-      ],
+      "fpsRational": [15, 1],
       "durationSeconds": 30,
       "timing": "constant",
       "hasAlpha": false,
@@ -349,14 +266,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Relaxing Op Art GIF by Joe Winograd.gif.jpg",
-        "frames": [
-          0,
-          90,
-          180,
-          269,
-          359,
-          449
-        ]
+        "frames": [0, 90, 180, 269, 359, 449]
       },
       "bytes": 59468768
     },
@@ -373,10 +283,7 @@
       "height": 480,
       "frameCount": 62,
       "fps": 15,
-      "fpsRational": [
-        15,
-        1
-      ],
+      "fpsRational": [15, 1],
       "durationSeconds": 4.133333,
       "timing": "constant",
       "hasAlpha": false,
@@ -388,14 +295,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Sesame Street Dancing GIF.gif.jpg",
-        "frames": [
-          0,
-          12,
-          24,
-          37,
-          49,
-          61
-        ]
+        "frames": [0, 12, 24, 37, 49, 61]
       },
       "bytes": 4251011
     },
@@ -412,10 +312,7 @@
       "height": 480,
       "frameCount": 100,
       "fps": 25,
-      "fpsRational": [
-        25,
-        1
-      ],
+      "fpsRational": [25, 1],
       "durationSeconds": 4,
       "timing": "constant",
       "hasAlpha": false,
@@ -427,14 +324,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Spiral Trippy Tunnel GIF by Feliks Tomasz Konczakowski.gif.jpg",
-        "frames": [
-          0,
-          20,
-          40,
-          59,
-          79,
-          99
-        ]
+        "frames": [0, 20, 40, 59, 79, 99]
       },
       "bytes": 7812269
     },
@@ -451,10 +341,7 @@
       "height": 500,
       "frameCount": 16,
       "fps": 20,
-      "fpsRational": [
-        20,
-        1
-      ],
+      "fpsRational": [20, 1],
       "durationSeconds": 0.8,
       "timing": "constant",
       "hasAlpha": false,
@@ -466,14 +353,7 @@
       },
       "filmstrip": {
         "file": "filmstrips/Trippy Animation GIF by Xenoself.gif.jpg",
-        "frames": [
-          0,
-          3,
-          6,
-          9,
-          12,
-          15
-        ]
+        "frames": [0, 3, 6, 9, 12, 15]
       },
       "bytes": 2010444
     }
